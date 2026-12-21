@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a4d4d"/><stop offset="1" stop-color="#0e6b6b"/>
+</linearGradient>
+<pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#c9a227" stroke-opacity="0.12" stroke-width="1"/>
+</pattern>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<rect width="1280" height="720" fill="url(#grid)"/>
+<circle cx="200" cy="140" r="55" fill="#c9a227"/><circle cx="224.75" cy="129.0" r="46.75" fill="#0a4d4d"/><path d="M330 98 L333.0 107.0 L342 110 L333.0 113.0 L330 122 L327.0 113.0 L318 110 L327.0 107.0 Z" fill="#c9a227" fill-opacity="0.9"/><path d="M420 172 L422.0 178.0 L428 180 L422.0 182.0 L420 188 L418.0 182.0 L412 180 L418.0 178.0 Z" fill="#c9a227" fill-opacity="0.6"/><rect x="440" y="470" width="400" height="20" rx="8" fill="#c9a227" fill-opacity="0.6"/><ellipse cx="560" cy="450" rx="60" ry="18" fill="#f7f1e3"/><rect x="500" y="420" width="120" height="30" rx="12" fill="#f7f1e3"/><ellipse cx="560" cy="420" rx="60" ry="18" fill="#123535"/><ellipse cx="560" cy="420" rx="34" ry="9" fill="#c9a227"/><rect x="700" y="405" width="52" height="66" rx="8" fill="#f7f1e3" fill-opacity="0.9"/><rect x="700" y="425" width="52" height="30" rx="4" fill="#0a4d4d" fill-opacity="0.5"/>
+<text x="640" y="650" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#f7f1e3" fill-opacity="0.85">Niat Puasa Ramadhan</text>
+</svg>
